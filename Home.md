@@ -29,8 +29,9 @@
 
 **2.Create a document and insert in to the databaseThe document should have fields as User ID, First Name, Last Name, Mobile Number and City**
 
+**Document Created:**
 
-
+![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/Document.PNG)
 
 **3.Perform a search on the database using the phone number and display the results.**
 
@@ -54,6 +55,14 @@
 **Output Obtained:**
 
 ![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/Output%20Obtained.PNG)
+
+**Search Using Name:**
+
+![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/searchuser.PNG)
+
+**Search Using Mobile Number:**
+
+![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/searchmobile.PNG)
 
 **Source Code:**
 
