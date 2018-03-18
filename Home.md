@@ -12,6 +12,8 @@
 
 **1.Create a new collection (database table) in your Mlab account and add a user** 
 
+Collection is created in the created Mlab account and a user is added to it named sindhu while the collection is named after icp9ase. Below are the attached related screenshots to the work performed.
+
 **Mlab Screen:**
 ![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/mlab%20screen.PNG)
 
@@ -27,13 +29,17 @@
 **Url:**
 ![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/url.PNG)
 
-**2.Create a document and insert in to the databaseThe document should have fields as User ID, First Name, Last Name, Mobile Number and City**
+**2.Create a document and insert in to the database. The document should have fields as User ID, First Name, Last Name, Mobile Number and City**
+
+A document is created and inserted in to the database with the above mentioned requirements from the source code.
 
 **Document Created:**
 
 ![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/Document.PNG)
 
 **3.Perform a search on the database using the phone number and display the results.**
+
+Search is made on the database and the output screenshots are attached below.
 
 **Code Screenshots :** 
 ![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/Search%20Data.PNG)
