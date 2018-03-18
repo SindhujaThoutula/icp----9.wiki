@@ -52,7 +52,7 @@ Search is made on the database and the output screenshots are attached below.
 
 **Command Prompt:**
 
-![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/Insert%20Output.PNG)
+![](https://github.com/SindhujaThoutula/icp----9/blob/master/Documentation/cmd.PNG)
 
 **MongoCollection:**
 
